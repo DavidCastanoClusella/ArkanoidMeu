@@ -24,6 +24,11 @@ public class Player : MonoBehaviour
 
     private void FixedUpdate()
     {
+        movement();
+    }
+
+    private void movement()
+    {
         if (Input.GetKey(left) && transform.position.x > borderLeft.transform.position.x)
         {
             transform.position += Vector3.left * velocityPlayer * Time.fixedDeltaTime;

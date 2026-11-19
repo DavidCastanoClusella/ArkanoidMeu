@@ -25,6 +25,8 @@ public class Brick : MonoBehaviour
             Destroy(gameObject);
             
             gm.AddDestroyedBrick();
+            
+            gm.AddScore();
         }
     }
 }

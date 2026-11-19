@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class DeadZone : MonoBehaviour
 {
+    public GameObject gameManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,7 +21,7 @@ public class DeadZone : MonoBehaviour
         if (other.gameObject.name == "Ball")
         {
             other.gameObject.GetComponent<Ball>().reset();
-            
+            gameManager.GetComponent<GameManager>().LoseLife();
         };
     }
 }
