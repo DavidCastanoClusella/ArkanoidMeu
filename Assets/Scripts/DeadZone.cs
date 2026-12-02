@@ -7,21 +7,21 @@ public class DeadZone : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.name == "Ball")
+        Ball ball = other.gameObject.GetComponent<Ball>();
+        if (ball != null)
         {
-            other.gameObject.GetComponent<Ball>().reset();
-            gameManager.GetComponent<GameManager>().LoseLife();
-        };
+            gameManager.GetComponent<GameManager>().BallLost(ball);
+        }
     }
 }
