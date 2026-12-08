@@ -644,8 +644,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -269.34702, y: 175.3}
-  m_SizeDelta: {x: -590.3788, y: -363.03}
+  m_AnchoredPosition: {x: -269.34702, y: 231.38}
+  m_SizeDelta: {x: -590.3788, y: -475.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &393635213
 MonoBehaviour:
@@ -857,8 +857,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -269.34702, y: 113.4}
-  m_SizeDelta: {x: -590.3788, y: -363.03}
+  m_AnchoredPosition: {x: -269.34705, y: 170.69897}
+  m_SizeDelta: {x: -590.3788, y: -477.628}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &415480289
 MonoBehaviour:
@@ -1566,6 +1566,7 @@ MonoBehaviour:
   velocityPlayer: 7
   borderRight: {fileID: 1265070719}
   borderLeft: {fileID: 168399261}
+  wideMultiplier: 1.5
 --- !u!1 &666984991
 GameObject:
   m_ObjectHideFlags: 0
@@ -1718,6 +1719,17 @@ MonoBehaviour:
   scoreText: {fileID: 1933193727}
   levelText: {fileID: 416666645}
   lifeText: {fileID: 2070663724}
+  startLifes: 3
+  maxLifes: 9
+  ballSpeed: 7
+  ballSpeedPerLevel: 0.5
+  maxBallSpeed: 10
+  powerUpChance: 0.15
+  powerUpChanceResistant: 0.3
+  extraBalls: 2
+  maxBalls: 8
+  wideDuration: 10
+  piercingDuration: 8
 --- !u!4 &723462246
 Transform:
   m_ObjectHideFlags: 0
@@ -2146,8 +2158,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -269.34702, y: 144.5}
-  m_SizeDelta: {x: -590.3788, y: -363.03}
+  m_AnchoredPosition: {x: -269.34702, y: 200.43}
+  m_SizeDelta: {x: -590.3788, y: -474.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &934326758
 MonoBehaviour:
@@ -2550,9 +2562,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2fba11dafb6126a4a8be3e09f6eb898e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Ball
-  force: 500
+  speed: 7
   startAgaing: 32
   text: {fileID: 863178551}
+  maxBounceAngle: 60
+  paddleInfluence: 15
+  minVertical: 0.3
 --- !u!58 &1304530401
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -2910,6 +2925,8 @@ MonoBehaviour:
   brickPrefab: {fileID: 1110844724933506233, guid: a9291a68267872044997ad1b2636c8af, type: 3}
   Rows: 4
   Columns: 7
+  MaxRows: 7
+  MaxColumns: 11
 --- !u!1 &1933193725
 GameObject:
   m_ObjectHideFlags: 0
@@ -2994,7 +3011,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
+  m_fontSize: 19.45
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
